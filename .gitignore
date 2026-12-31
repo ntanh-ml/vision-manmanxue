@@ -1,0 +1,7 @@
+# Kết quả chạy: chỉ giữ JSON (README lấy số từ đó), bỏ file tạm khác
+*/data/*
+!*/data/*.json
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/

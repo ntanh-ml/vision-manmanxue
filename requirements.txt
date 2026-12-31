@@ -1,0 +1,4 @@
+numpy>=1.26
+opencv-python-headless>=4.9
+torch>=2.2        # EP11, EP12 才需要 only for EP11 and EP12
+jupyter
